@@ -24674,7 +24674,7 @@ do
 	local NeverLose = InitNeverLoseUI(false)
 	local Window = NeverLose:CreateWindow({
 		Name = "CelestialHub",
-		Content = "MM2  |  PC",
+		Content = "MM2  |  celestial closed v120",
 		Size = UDim2.fromOffset(620, 540),
 		Enable3DRenderer = false,
 		Keybind = "RightShift",
